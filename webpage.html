@@ -12,163 +12,210 @@
 </head>
 <body>
     <header>
-        <div class="navbar">
-            <div class = "nav_logo border">
+        <div class="navbar" role="navigation" aria-label="Main Navigation">
+            <div class="nav_logo border">
                 <div class="logo"></div>
             </div>
+            
             <div class="nav_address border">
                 <p class="add1">Deliver to</p>
                 <div class="add_icon">
                     <i class="fa-solid fa-location-dot"></i>
-                    <p class="add2">INDIA</p>
+                    <p class="add2">India</p>
                 </div>
             </div>
+
             <div class="navbar-search">
-                <select class="search-select">
+                <select class="search-select" aria-label="Select search category">
                     <option>All</option>
+                    <option>Electronics</option>
+                    <option>Fashion</option>
+                    <option>Home</option>
                 </select>
-                <input placeholder="Search Amazon" class="search-input">
+                <input placeholder="Search Amazon" class="search-input" aria-label="Search">
                 <div class="search-icon">
                     <i class="fa-solid fa-magnifying-glass"></i>
                 </div>
             </div>
+
             <div class="nav-signin border">
                 <p><span>Hello, Sign in</span></p>
                 <p class="nav-second">Account & Lists</p>
             </div>
+
             <div class="nav-return border">
                 <p><span>Returns</span></p>
                 <p class="nav-second">& Orders</p>
             </div>
+
             <div class="nav-cart border">
                 <i class="fa-solid fa-cart-shopping"></i>
                 <p class="cart-text">Cart</p>
             </div>
+
             <div class="nav-menuphone">
                 <i class="fa-solid fa-bars"></i>
             </div>
         </div>
-        <div class="subnav">
-            <p class="subnav-text border"><i class="fa-solid fa-bars"></i>All</p>
-            <p class="subnav-text border">Today's Deals</p>
-            <p class="subnav-text border">Customer Service</p>
-            <p class="subnav-text border">Registry</p>
-            <p class="subnav-text border">Gift Cards</p>
-            <p class="subnav-text border">Sell</p>
-            <p class="subnav-text-right border">Shop Deals in Electronics</p>
-        </div>
+
+        <nav class="subnav">
+            <div class="subnav-text border"><i class="fa-solid fa-bars"></i> All</div>
+            <a href="#" class="subnav-text border">Today's Deals</a>
+            <a href="#" class="subnav-text border">Customer Service</a>
+            <a href="#" class="subnav-text border">Registry</a>
+            <a href="#" class="subnav-text border">Gift Cards</a>
+            <a href="#" class="subnav-text border">Sell</a>
+            <div class="subnav-text-right border">Shop Deals in Electronics</div>
+        </nav>
     </header>
-    <div class="hero-section">
-        <div class="backg"></div>
-        <div class="hero-message">
-            <p>You are on amazon.com. You can also shop on Amazon India for millions of products with fast local delivery. <a href="#">Click here to go to amazon.in</a></p>
-        </div>
-    </div>
-    <div class="shop-section">
-        <div class="box1 box">
-            <div class="box-content">
-                 <h2>Health & Personal Care</h2>
-                <div class="box-image" style="background-image: url('box1.jpg');"></div>
-                <p class="box-text"><a href="#" style="text-decoration: none;">See More</a>  </p>
+
+    <main>
+        <div class="hero-section">
+            <div class="backg" role="img" aria-label="Hero Background"></div>
+            <div class="hero-message">
+                <p>You are on amazon.com. You can also shop on Amazon India for millions of products with fast local delivery. <a href="#">Click here to go to amazon.in</a></p>
             </div>
         </div>
-        <div class="box2 box">
-            <div class="box-content">
-                <h2>Cloths</h2>
-                <div class="box-image" style="background-image: url('box2.jpg');"></div>
-                <p class="box-text"><a href="#" style="text-decoration: none;">See More</a>  </p>
-            </div>
+
+        <div class="shop-section">
+            <article class="box">
+                <div class="box-content">
+                    <h2>Health & Personal Care</h2>
+                    <div class="box-image" style="background-image: url('box1.jpg');"></div>
+                    <div class="box-text"><a href="#">See More</a></div>
+                </div>
+            </article>
+
+            <article class="box">
+                <div class="box-content">
+                    <h2>Cloths</h2>
+                    <div class="box-image" style="background-image: url('box2.jpg');"></div>
+                    <div class="box-text"><a href="#">See More</a></div>
+                </div>
+            </article>
+
+            <article class="box">
+                <div class="box-content">
+                    <h2>Furniture</h2>
+                    <div class="box-image" style="background-image: url('box1.jpg');"></div>
+                    <div class="box-text"><a href="#">See More</a></div>
+                </div>
+            </article>
+
+            <article class="box">
+                <div class="box-content">
+                    <h2>Electronics</h2>
+                    <div class="box-image" style="background-image: url('box2.jpg');"></div>
+                    <div class="box-text"><a href="#">See More</a></div>
+                </div>
+            </article>
+
+            <article class="box">
+                <div class="box-content">
+                    <h2>Beauty Picks</h2>
+                    <div class="box-image" style="background-image: url('box1.jpg');"></div>
+                    <div class="box-text"><a href="#">See More</a></div>
+                </div>
+            </article>
+
+            <article class="box">
+                <div class="box-content">
+                    <h2>New Arrivals in Toys</h2>
+                    <div class="box-image" style="background-image: url('box2.jpg');"></div>
+                    <div class="box-text"><a href="#">See More</a></div>
+                </div>
+            </article>
+
+            <article class="box">
+                <div class="box-content">
+                    <h2>Pet Care</h2>
+                    <div class="box-image" style="background-image: url('box1.jpg');"></div>
+                    <div class="box-text"><a href="#">See More</a></div>
+                </div>
+            </article>
+
+            <article class="box">
+                <div class="box-content">
+                    <h2>Fashion Trends</h2>
+                    <div class="box-image" style="background-image: url('box2.jpg');"></div>
+                    <div class="box-text"><a href="#">See More</a></div>
+                </div>   
+            </article>
         </div>
-        <div class="box3 box">
-            <div class="box-content">
-                <h2>Furniture</h2>
-                <div class="box-image" style="background-image: url('box1.jpg');"></div>
-                <p class="box-text"><a href="#" style="text-decoration: none;">See More</a>  </p>
-            </div>
-        </div>
-        <div class="box4 box">
-            <div class="box-content">
-                <h2>Electronics</h2>
-                <div class="box-image" style="background-image: url('box2.jpg');"></div>
-                <p class="box-text"><a href="#" style="text-decoration: none;">See More</a>  </p>
-            </div>
-        </div>
-        <div class="box5 box">
-            <div class="box-content">
-                <h2>Beauty Pics</h2>
-                <div class="box-image" style="background-image: url('box1.jpg');"></div>
-                <p class="box-text"><a href="#" style="text-decoration: none;">See More</a>  </p>
-            </div>
-        </div>
-        <div class="box6 box">
-            <div class="box-content">
-                <h2>New Arrival in toys</h2>
-                <div class="box-image" style="background-image: url('box2.jpg');"></div>
-                <p class="box-text"><a href="#" style="text-decoration: none;">See More</a>  </p>
-            </div>
-        </div>
-        <div class="box7 box">
-            <div class="box-content">
-                <h2>Pet Care</h2>
-                <div class="box-image" style="background-image: url('box1.jpg');"></div>
-                <p class="box-text"><a href="#" style="text-decoration: none;">See More</a>  </p>
-            </div>
-        </div>
-        <div class="box8 box">
-            <div class="box-content">
-                <h2>Discover Fashion Trends</h2>
-                <div class="box-image" style="background-image: url('box2.jpg');"></div>
-                <p class="box-text"><a href="" style="text-decoration: none;">See More</a>  </p>
-            </div>   
-        </div>
-    </div>
-    <footer>
-        <div class="foot-panel1">
+    </main>
+
+    <footer role="contentinfo">
+        <div class="foot-panel1" id="backToTop">
             Back to Top
         </div>
+        
         <div class="foot-panel2">
             <ul>
                 <p>Get to Know Us</p>
-                <a>About Amazon</a>
-                <a>Careers</a>
-                <a>Press Releases</a>
-                <a>Amazon Science</a> 
+                <li><a href="#">About Amazon</a></li>
+                <li><a href="#">Careers</a></li>
+                <li><a href="#">Press Releases</a></li>
+                <li><a href="#">Amazon Science</a></li> 
             </ul>
             <ul>
-                <p>Get to Know Us</p>
-                <a>About Amazon</a>
-                <a>Careers</a>
-                <a>Press Releases</a>
-                <a>Amazon Science</a> 
+                <p>Connect with Us</p>
+                <li><a href="#">Facebook</a></li>
+                <li><a href="#">Twitter</a></li>
+                <li><a href="#">Instagram</a></li>
             </ul>
             <ul>
-                <p>Get to Know Us</p>
-                <a>About Amazon</a>
-                <a>Careers</a>
-                <a>Press Releases</a>
-                <a>Amazon Science</a> 
+                <p>Make Money with Us</p>
+                <li><a href="#">Sell on Amazon</a></li>
+                <li><a href="#">Sell under Amazon Accelerator</a></li>
+                <li><a href="#">Protect and Build Your Brand</a></li>
+                <li><a href="#">Amazon Global Selling</a></li>
             </ul>
             <ul>
-                <p>Get to Know Us</p>
-                <a>About Amazon</a>
-                <a>Careers</a>
-                <a>Press Releases</a>
-                <a>Amazon Science</a> 
+                <p>Let Us Help You</p>
+                <li><a href="#">COVID-19 and Amazon</a></li>
+                <li><a href="#">Your Account</a></li>
+                <li><a href="#">Returns Centre</a></li>
+                <li><a href="#">Recalls and Product Safety Alerts</a></li>
             </ul>
         </div>
+
         <div class="foot-panel3">
             <div class="logo"></div>
         </div>
+
         <div class="foot-panel4">
             <div class="pages">
-                <a>Conditions of Use & Sale</a>
-                <a>Privacy Notice</a>
-                <a>Your Ads Privacy Choices</a>
+                <a href="#">Conditions of Use & Sale</a>
+                <a href="#">Privacy Notice</a>
+                <a href="#">Your Ads Privacy Choices</a>
             </div>
             <div class="copyright">
                 <p>© 1996-2025, Amazon.com, Inc. or its affiliates</p>
             </div>
         </div>
     </footer>
+    <script>
+        // Back to top functionality
+        document.getElementById('backToTop').addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Simple search category interaction
+        const searchSelect = document.querySelector('.search-select');
+        searchSelect.addEventListener('change', (e) => {
+            console.log('Search category changed to:', e.target.value);
+            // In a real app, this might update the search placeholder or context
+        });
+
+        // Add sticky header behavior on scroll
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+    </script>
 </body>
 </html>
