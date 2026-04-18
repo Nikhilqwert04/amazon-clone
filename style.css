@@ -60,7 +60,8 @@ body {
 }
 
 .logo {
-    background-image: url("amazon.jpg"); /* Replaced if needed, but keeping user asset */
+    background-image: url("amazon.jpg");
+    /* Replaced if needed, but keeping user asset */
     background-size: contain;
     background-position: center;
     background-repeat: no-repeat;
@@ -161,7 +162,9 @@ body {
     background-color: var(--amazon-orange);
 }
 
-.nav-signin, .nav-return, .nav-cart {
+.nav-signin,
+.nav-return,
+.nav-cart {
     cursor: pointer;
 }
 
@@ -257,7 +260,7 @@ span {
     left: 20px;
     right: 20px;
     border-radius: 2px;
-    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
 }
 
 .hero-message a {
@@ -276,7 +279,8 @@ span {
     grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
     gap: 20px;
     padding: 0 20px 20px;
-    margin-top: -300px; /* Pull products over gradient */
+    margin-top: -300px;
+    /* Pull products over gradient */
     position: relative;
     z-index: 10;
     max-width: 1500px;
@@ -441,11 +445,13 @@ footer {
     .navbar-search {
         margin: 0 1rem;
     }
-    
-    .nav_address, .nav-signin, .nav-return {
+
+    .nav_address,
+    .nav-signin,
+    .nav-return {
         display: none;
     }
-    
+
     .nav-menuphone {
         display: block;
         font-size: 1.5rem;
@@ -458,21 +464,21 @@ footer {
         overflow-x: auto;
         justify-content: flex-start;
     }
-    
+
     .subnav-text-right {
         display: none;
     }
-    
+
     .hero-message {
         bottom: 150px;
         font-size: 0.8rem;
     }
-    
+
     .shop-section {
         margin-top: -100px;
         grid-template-columns: 1fr;
     }
-    
+
     .box {
         height: auto;
         min-height: 350px;
@@ -480,7 +486,10 @@ footer {
 }
 
 @media screen and (max-width: 876px) {
-    .nav-signin, .nav-return, .nav-cart {
+
+    .nav-signin,
+    .nav-return,
+    .nav-cart {
         /* Redefining if needed based on above logic */
     }
-}
+}
