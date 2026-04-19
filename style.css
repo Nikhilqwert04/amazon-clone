@@ -343,7 +343,7 @@ span {
 }
 
 .box-text a:hover {
-    color: var(--link-hover);
+    color: #c45500;
     text-decoration: underline !important;
 }
 
